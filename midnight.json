@@ -1,0 +1,19 @@
+{
+  "name": "Dark Matter",
+  "version": "3.0.0",
+  "authors": ["Tropical#8908", "Hammock#3110"],
+  "description": "A cold, dark & frosty theme.",
+  "source": "https://github.com/DiscordStyles/DarkMatter/",
+  "variables": {
+    "avatar-size": "32px",
+    "background-solid": "#161921",
+    "background-solid-dark": "#101218",
+    "background-solid-darker": "#0c0e12",
+    "accent": "#25ace8",
+    "accent-alt": "#1d6586"
+  },
+  "assets": {
+    "background-image": "https://i.imgur.com/7SbtKvw.png",
+    "home-image": "https://i.imgur.com/233d55Y.gif"
+  }
+}
